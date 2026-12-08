@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+data/recent/
+data/restaurants_by_gu/
+data/probe_*
+.streamlit/secrets.toml
+.DS_Store
+*.log
